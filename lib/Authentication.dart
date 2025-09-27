@@ -74,7 +74,7 @@ class _AuthenticationState extends State<Authentication> {
             Row(
               children: <Widget>[
                 Expanded(child: Divider(color: Colors.green)),
-                Text("OR",style: TextStyle(color: Colors.white),),
+                Text("OR", style: TextStyle(color: Colors.white)),
                 Expanded(child: Divider(color: Colors.green)),
               ],
             ),
